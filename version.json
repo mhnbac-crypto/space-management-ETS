@@ -1,0 +1,10 @@
+{
+  "exbVersion": "1.22.0",
+  "exbBuildNum": "1478",
+  "exbBuildCommit": "2be292640be1e3b8ac2093a5b44da751ebcf123e",
+  "exbBuildBranch": "origin/release/dev1.22",
+  "exbExtensionsBuildCommit": "107a13dc55ae51375b421cff2439052d3b2c5027",
+  "exbExtensionsBuildBranch": "origin/release/dev1.22",
+  "exbBuildDate": "20261126.151239.CST",
+  "productVersion": "ArcGIS Experience Builder"
+}

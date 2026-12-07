@@ -1,0 +1,9 @@
+packages:
+  - "."
+allowBuilds:
+  unrs-resolver: true
+confirmModulesPurge: false
+minimumReleaseAge: 0
+overrides:
+  js-yaml@<=4.1.1: '>=4.2.0'
+strictPeerDependencies: false
