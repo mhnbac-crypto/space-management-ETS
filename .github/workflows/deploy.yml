@@ -1,0 +1,46 @@
+name: ETS Space Management CI-CD
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-source:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Display repository structure
+        run: ls -la
+
+      - name: Verify client configuration
+        run: |
+          test -f client/package.json
+          test -f client/pnpm-lock.yaml
+          echo "Client configuration verified"
+
+      - name: Verify server configuration
+        run: |
+          test -f server/package.json
+          test -f server/public/apps/0/config.json
+          echo "Server configuration verified"
+
+      - name: Verify custom widget
+        run: |
+          test -f client/your-extensions/widgets/ets-space-analysis/manifest.json
+          test -f client/your-extensions/widgets/ets-space-analysis/src/runtime/widget.tsx
+          test -f client/your-extensions/widgets/ets-space-analysis/src/setting/setting.tsx
+          echo "Custom widget verified"
+
+      - name: Verification completed
+        run: echo "ETS Space Management source verification successful"
