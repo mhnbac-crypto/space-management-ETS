@@ -1,0 +1,62 @@
+
+# Ignore everything by default
+/*
+
+# Keep Git configuration and documentation
+!/.gitignore
+!/README.md
+!/.github/
+
+# Include our custom Experience Builder widget
+!/client/
+/client/*
+
+!/client/your-extensions/
+/client/your-extensions/*
+
+!/client/your-extensions/widgets/
+/client/your-extensions/widgets/*
+
+!/client/your-extensions/widgets/ets-space-analysis/
+
+# Node.js dependencies
+node_modules/
+
+# Generated and compiled files
+dist/
+build/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Sensitive ETS schedule data
+schedule.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files and archives
+*.tmp
+*.zip
+*.bak
