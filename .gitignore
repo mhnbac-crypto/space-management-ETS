@@ -1,12 +1,97 @@
-# Node.js dependenciess
+# ETS Space Management - Experience Builder 1.22
+
+# ==========================================
+# NODE.JS DEPENDENCIES
+# ==========================================
+
 node_modules/
 **/node_modules/
-/client/node_modules/
-/server/node_modules/
+.pnpm/
+.pnpm-store/
 
-# pnpm dependencies and cache
-**/.pnpm/
-**/.pnpm-store/
+# ==========================================
+# GENERATED FILES AND CACHE
+# ==========================================
 
-# Previous Git repository backup
+dist/
+build/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# ==========================================
+# SECURITY AND CREDENTIALS
+# ==========================================
+
+.env
+.env.*
+.npmrc
+
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+
+credentials.json
+secrets.json
+signin-info.json
+
+/server/cert/
+
+# ==========================================
+# INSTITUTIONAL DATA
+# ==========================================
+
+schedule.json
+
+# ==========================================
+# ORIGINAL ESRI FRAMEWORK
+# ==========================================
+
+/client/jimu-ai/
+/client/jimu-arcgis/
+/client/jimu-core/
+/client/jimu-data-source/
+/client/jimu-for-builder/
+/client/jimu-for-test/
+/client/jimu-icons/
+/client/jimu-layouts/
+/client/jimu-theme/
+/client/jimu-ui/
+/client/builder/
+/client/scripts/
+/client/types/
+/client/webpack/
+/client/__mocks__/
+/client/.github/
+
+/server/src/
+/server/scripts/
+
+# ==========================================
+# SAMPLE WIDGETS
+# ==========================================
+
+/client/your-extensions/widgets/simple/
+
+# ==========================================
+# LOCAL SETTINGS AND TEMPORARY FILES
+# ==========================================
+
 .git-backup/
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.log
+*.tmp
+*.bak
+*.zip
+
+npm-debug.log*
+pnpm-debug.log*

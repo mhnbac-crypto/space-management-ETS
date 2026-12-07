@@ -1,0 +1,21 @@
+
+{
+  "name": "ets-space-analysis",
+  "label": "ETS Space Analysis",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing; adapted for ETS",
+  "description": "Interactive 3D campus space analysis with building and floor filters, dynamic room coloring, and synchronized pie charts.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "properties": {},
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 400,
+    "height": 600
+  }
+}
