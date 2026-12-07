@@ -1,62 +1,100 @@
+# ETS Space Management - Experience Builder 1.22
 
 # Ignore everything by default
 /*
-
-# Keep Git configuration and documentation
 !/.gitignore
 !/README.md
 !/.github/
+!/version.json
 
-# Include our custom Experience Builder widget
+# ==========================================
+# CLIENT CONFIGURATION
+# ==========================================
+
 !/client/
 /client/*
 
+!/client/package.json
+!/client/pnpm-lock.yaml
+!/client/pnpm-workspace.yaml
+!/client/tsconfig.json
+!/client/tscheck.tsconfig.json
+
+# Custom extensions
 !/client/your-extensions/
 /client/your-extensions/*
 
+!/client/your-extensions/manifest.json
 !/client/your-extensions/widgets/
 /client/your-extensions/widgets/*
 
+# ETS Space Analysis widget
 !/client/your-extensions/widgets/ets-space-analysis/
 
-# Node.js dependencies
-node_modules/
+# ==========================================
+# SERVER CONFIGURATION
+# ==========================================
 
-# Generated and compiled files
+!/server/
+/server/*
+
+!/server/package.json
+!/server/pnpm-lock.yaml
+!/server/pnpm-workspace.yaml
+!/server/version.json
+
+# Saved Experience Builder application
+!/server/public/
+/server/public/*
+
+!/server/public/apps/
+/server/public/apps/*
+
+!/server/public/apps/0/
+
+# ==========================================
+# DEPENDENCIES AND GENERATED OUTPUT
+# ==========================================
+
+node_modules/
 dist/
 build/
 .cache/
 coverage/
 *.tsbuildinfo
 
-# Logs
-*.log
-npm-debug.log*
-pnpm-debug.log*
+# ==========================================
+# CREDENTIALS AND INSTITUTIONAL DATA
+# ==========================================
 
-# Environment variables and credentials
 .env
 .env.*
+.npmrc
 *.pem
 *.key
+*.cert
+*.crt
 *.pfx
 *.p12
+
 credentials.json
 secrets.json
-
-# Sensitive ETS schedule data
+signin-info.json
 schedule.json
 
-# IDE configuration
+/server/cert/
+
+# ==========================================
+# LOCAL SETTINGS AND TEMPORARY FILES
+# ==========================================
+
 .vscode/
 .idea/
-
-# Operating system files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Temporary files and archives
+*.log
 *.tmp
-*.zip
 *.bak
+*.zip
